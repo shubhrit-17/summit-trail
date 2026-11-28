@@ -1,0 +1,973 @@
+{
+  "brand": {
+    "name": "Summit Trail",
+    "logoUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuBNrFriJbiK8phZO37swtxW5RHYaSQU5sOymiZ3-2XK4rC-9xJDoD1j_bQtrrL1kfVl1owLXxhYJBsA3YHiYGY-I2ODah_tg1YyGucB2WUQ4GUcUeC_XuJi60l6pCYufMK1GdvFMKqF4EeSpJdc49D0aK1lo_DPebXEFtmo7P5Zhg0ChB0CF88uohRKeQk_P43jXJiNG1MG5FhTa-rfo1VPqxT4jVf4fVYkJG0grxs",
+    "version": "v2.4",
+    "partner": "Survey of India Digital Mapping Partner"
+  },
+  "userProfile": {
+    "name": "Arjun Sharma",
+    "badge": "Alpine Explorer • SDRF Registered",
+    "avatarUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuA3nkiBvDWdD5eUd22U7HFJ6xm10PMmGCxEeVMgN19MHuPSmSRT5YZyQdEioaS0vVp22u32Tq8_BLl9mN3tkG9LX0Om6JxaE-OgfCo_r6ZGDvu0KeODzYGkPiPTuwLGB7naqvk1ebNJNeQBUWB3wGmbq95xfoT6N_rDlhy8BbnvgFuswv8MQEi9aWlco5rTkdfDKdo2uu_oo7HcD0dZV12hTGWdy68kpGsbiiB0zE8",
+    "stats": {
+      "treksDone": 7,
+      "kmHiked": 142,
+      "maxAscent": "16.4k",
+      "toposSaved": 4
+    },
+    "trekLogs": [
+      {
+        "id": "kedarkantha",
+        "name": "Kedarkantha Summit",
+        "meta": "Jan 2025 • 12,500 ft • 21.4 km",
+        "icon": "terrain",
+        "href": "/trek/kedarkantha"
+      },
+      {
+        "id": "vof",
+        "name": "Valley of Flowers & Hemkund",
+        "meta": "Aug 2024 • 14,107 ft • 38.0 km",
+        "icon": "nature_people",
+        "href": "/trek/vof"
+      }
+    ],
+    "storage": {
+      "usedGb": 2.1,
+      "limitGb": 8.0,
+      "offlineLimitGb": 64,
+      "freeGb": 38.6,
+      "topoGb": 1.6,
+      "satelliteMb": 410,
+      "tempCacheMb": 340
+    }
+  },
+  "explore": {
+    "hero": {
+      "tag": "India Trail Network",
+      "title": "Explore Indian Trails",
+      "subtitle": "Verified topo maps, real-time conditions & permit clearance",
+      "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuBHtlIURmh8YXB4vWTROGlXFywxik9AyEomiRqfabsKGRZdU7nIVdb9VhKNWL8jqvo5V5548NXN8KZbcTsoWa6tLIC9phfSNcegbSPL5PlnTSts8yx69abjvF4xQg8iHeiOArYz3N4BWlZblS_CqzTRgtt5PS5h4ZJczpS9SoIseeonNXvOiAGaKZsaWg8c9CkEQy8o9E8U1rhfEdNGWYSAb3Dx33k4zxOAqdnwiVo"
+    },
+    "regions": [
+      { "id": "all", "label": "All India" },
+      { "id": "himachal", "label": "Himachal Pradesh" },
+      { "id": "uttarakhand", "label": "Uttarakhand" },
+      { "id": "ladakh", "label": "Ladakh & Zanskar" },
+      { "id": "sikkim", "label": "Sikkim" },
+      { "id": "western-ghats", "label": "Western Ghats" },
+      { "id": "kashmir", "label": "Kashmir" }
+    ],
+    "continueTrek": {
+      "title": "Kedarkantha Summit",
+      "altitude": "12,500 ft",
+      "stage": "Day 2 of 4 · Juda Ka Talab Basecamp",
+      "progress": 45,
+      "nextWaypoint": "Next: Kedarkantha Base (3.4 km)",
+      "href": "/maps/navigation"
+    },
+    "corridorPins": [
+      { "id": "markha", "name": "Markha / Chadar", "region": "Ladakh", "info": "Markha Valley · Ladakh · 17,060 ft", "posClass": "top-6 left-16", "secondary": false },
+      { "id": "hampta", "name": "Hampta Pass", "region": "Himachal", "info": "Hampta Pass · Himachal · 14,100 ft", "posClass": "top-14 left-44", "secondary": false },
+      { "id": "kedarkantha", "name": "Kedarkantha", "region": "Uttarakhand", "info": "Kedarkantha · Uttarakhand · 12,500 ft", "posClass": "top-24 right-10", "secondary": false },
+      { "id": "sandakphu", "name": "Sandakphu", "region": "Sikkim / WB", "info": "Goechala & Sandakphu · Sikkim / WB", "posClass": "bottom-16 right-6", "secondary": true },
+      { "id": "kudremukh", "name": "Kudremukh", "region": "Western Ghats", "info": "Kudremukh Peak · Karnataka · 6,214 ft", "posClass": "bottom-6 left-12", "secondary": false }
+    ],
+    "bestThisMonth": [
+      {
+        "id": "vof",
+        "title": "Valley of Flowers",
+        "location": "Chamoli, Uttarakhand",
+        "altitude": "12,000 ft",
+        "tag": "Full Bloom Period",
+        "highlight": "Peak Monsoon Flora",
+        "highlightColor": "text-secondary",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCUew6pSMpkBfyhY5uCB_Cmx16lXU93-K-10ee2bFIf4j9CZsq6bgY6rr-Tyn8ltQ2VH4FVKnYJZkjFqTAW-Kj-J1T_dn2ay2XnuyjUVVJ-dsw8wfcq4u2u9VA6OzalhJZssqH_M7ag1ExxdfIoU3MiLrrc-SFaua1GN2bcGNfl8FizSqwnaTQgQJ8q1asDgXhWPk5RhV1xakaS8edVzbMCX9sVkG_4Iqxz9FE5dP8"
+      },
+      {
+        "id": "kgl",
+        "title": "Kashmir Great Lakes",
+        "location": "Sonamarg, Kashmir",
+        "altitude": "13,750 ft",
+        "tag": "Emerald Meadows Open",
+        "highlight": "7 Alpine Tarns",
+        "highlightColor": "text-primary",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuA1wPEBor-guUZfLOOfTisiy3yafEPvCY_867GbeVfn47pKAC0V0veB1yGsbfytsUB2Wz2C1Nx6uwo7ca0lM6Fhw3wSsypsSv0fg9IEbDDXniYadft0kOnNjhRiHXLfdGp8UnxoGFeplz4tf1I9gMa8Nj0cgW-s7zsWKcQz5Lg4gHURLD25PHcW2E0b6F2Q6W0Ucy34knh30tQBzYpHkrNaEFxrhKFi8v0g2nlE070"
+      },
+      {
+        "id": "hampta",
+        "title": "Hampta Pass",
+        "location": "Kullu to Spiti, HP",
+        "altitude": "14,100 ft",
+        "tag": "Rainshadow Crossover",
+        "highlight": "Dry Spiti Side",
+        "highlightColor": "text-primary",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD2RAv4LHBahLcJ9H2TzBw_8ebOxsYSNOIGDO_5aJpOygsNtyyUrBX5gNpJukoNuEmuEOMoF5szGg0MTSQ5pqElLFlDpFiAP93xcQ0VZVDWUKhynR2VmeiPFdgesJD2uSs4kJAKnLgSFvl_QaumYfD_Q-Y60oBFghhX9ueAwS7TvqkGYdQeIlzYvEbhQLjHS8-pBWJTiO0aFu-zGKqnr601D3bThAggSsjrr40h88g"
+      }
+    ],
+    "curatedTreks": [
+      {
+        "id": "vof",
+        "name": "Valley of Flowers",
+        "region": "uttarakhand",
+        "location": "Chamoli, Uttarakhand",
+        "status": "Open & Trekable",
+        "statusVariant": "open",
+        "season": "Jul – Sep",
+        "difficulty": "Easy-Mod",
+        "difficultyError": false,
+        "duration": "6 Days",
+        "maxAltitude": "12,000 ft",
+        "bookmarked": false,
+        "href": "/trek/vof",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCUew6pSMpkBfyhY5uCB_Cmx16lXU93-K-10ee2bFIf4j9CZsq6bgY6rr-Tyn8ltQ2VH4FVKnYJZkjFqTAW-Kj-J1T_dn2ay2XnuyjUVVJ-dsw8wfcq4u2u9VA6OzalhJZssqH_M7ag1ExxdfIoU3MiLrrc-SFaua1GN2bcGNfl8FizSqwnaTQgQJ8q1asDgXhWPk5RhV1xakaS8edVzbMCX9sVkG_4Iqxz9FE5dP8"
+      },
+      {
+        "id": "kedarkantha",
+        "name": "Kedarkantha Summit",
+        "region": "uttarakhand",
+        "location": "Sankri, Uttarakhand",
+        "status": "Open & Trekable",
+        "statusVariant": "open",
+        "season": "Year Round",
+        "difficulty": "Moderate",
+        "difficultyError": false,
+        "duration": "4 Days",
+        "maxAltitude": "12,500 ft",
+        "bookmarked": true,
+        "href": "/trek/kedarkantha",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuBHtlIURmh8YXB4vWTROGlXFywxik9AyEomiRqfabsKGRZdU7nIVdb9VhKNWL8jqvo5V5548NXN8KZbcTsoWa6tLIC9phfSNcegbSPL5PlnTSts8yx69abjvF4xQg8iHeiOArYz3N4BWlZblS_CqzTRgtt5PS5h4ZJczpS9SoIseeonNXvOiAGaKZsaWg8c9CkEQy8o9E8U1rhfEdNGWYSAb3Dx33k4zxOAqdnwiVo"
+      },
+      {
+        "id": "hampta",
+        "name": "Hampta Pass Crossover",
+        "region": "himachal",
+        "location": "Manali to Spiti, Himachal Pradesh",
+        "status": "Open & Trekable",
+        "statusVariant": "open",
+        "season": "Jun – Sep",
+        "difficulty": "Moderate",
+        "difficultyError": false,
+        "duration": "5 Days",
+        "maxAltitude": "14,100 ft",
+        "bookmarked": false,
+        "href": "/trek/hampta",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD2RAv4LHBahLcJ9H2TzBw_8ebOxsYSNOIGDO_5aJpOygsNtyyUrBX5gNpJukoNuEmuEOMoF5szGg0MTSQ5pqElLFlDpFiAP93xcQ0VZVDWUKhynR2VmeiPFdgesJD2uSs4kJAKnLgSFvl_QaumYfD_Q-Y60oBFghhX9ueAwS7TvqkGYdQeIlzYvEbhQLjHS8-pBWJTiO0aFu-zGKqnr601D3bThAggSsjrr40h88g"
+      },
+      {
+        "id": "roopkund",
+        "name": "Roopkund Mystery Lake",
+        "region": "uttarakhand",
+        "location": "Chamoli, Uttarakhand",
+        "status": "Permit Restricted (Monsoon)",
+        "statusVariant": "restricted",
+        "season": "Sep – Nov",
+        "difficulty": "Strenuous",
+        "difficultyError": true,
+        "duration": "8 Days",
+        "maxAltitude": "15,696 ft",
+        "bookmarked": false,
+        "href": "/trek/roopkund",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuA-68e5sR6MCvvZ9AfosFQ377xh3hQv8Q8x3MfJAcC7ubxf-Tpb0WS-lLxqB_RUKj6Q52Kao24upMR5kDzxRCwX3yyIrE8BXn8Ey72RPrKEhupqNZ_f-anFaSSL1O7_pZmq_TTBytDHgbsWonsGpuuQ2B4lfWkyx-RyuQYlsq0M5jvaS_DZ4jrvuVA-9NycpAlBpb4D6_O5BdMjVX22bULEnaPbF5FmqhfPn7cYG-E"
+      }
+    ]
+  },
+  "discover": {
+    "corridorImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuA1wPEBor-guUZfLOOfTisiy3yafEPvCY_867GbeVfn47pKAC0V0veB1yGsbfytsUB2Wz2C1Nx6uwo7ca0lM6Fhw3wSsypsSv0fg9IEbDDXniYadft0kOnNjhRiHXLfdGp8UnxoGFeplz4tf1I9gMa8Nj0cgW-s7zsWKcQz5Lg4gHURLD25PHcW2E0b6F2Q6W0Ucy34knh30tQBzYpHkrNaEFxrhKFi8v0g2nlE070",
+    "featuredTreks": [
+      {
+        "id": "hampta",
+        "region": "himachal",
+        "name": "Hampta Pass",
+        "state": "Himachal Pradesh",
+        "difficulty": "Moderate",
+        "difficultyStyle": "bg-primary-fixed text-on-primary-fixed",
+        "months": "Jun – Sep",
+        "elevation": "14,100 ft",
+        "duration": "5 Days",
+        "bestSeason": "Monsoon",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD2RAv4LHBahLcJ9H2TzBw_8ebOxsYSNOIGDO_5aJpOygsNtyyUrBX5gNpJukoNuEmuEOMoF5szGg0MTSQ5pqElLFlDpFiAP93xcQ0VZVDWUKhynR2VmeiPFdgesJD2uSs4kJAKnLgSFvl_QaumYfD_Q-Y60oBFghhX9ueAwS7TvqkGYdQeIlzYvEbhQLjHS8-pBWJTiO0aFu-zGKqnr601D3bThAggSsjrr40h88g"
+      },
+      {
+        "id": "vof",
+        "region": "uttarakhand",
+        "name": "Valley of Flowers",
+        "state": "Uttarakhand",
+        "difficulty": "Easy-Moderate",
+        "difficultyStyle": "bg-primary-fixed text-on-primary-fixed",
+        "months": "Jul – Sep",
+        "elevation": "12,000 ft",
+        "duration": "6 Days",
+        "bestSeason": "Late Summer",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCUew6pSMpkBfyhY5uCB_Cmx16lXU93-K-10ee2bFIf4j9CZsq6bgY6rr-Tyn8ltQ2VH4FVKnYJZkjFqTAW-Kj-J1T_dn2ay2XnuyjUVVJ-dsw8wfcq4u2u9VA6OzalhJZssqH_M7ag1ExxdfIoU3MiLrrc-SFaua1GN2bcGNfl8FizSqwnaTQgQJ8q1asDgXhWPk5RhV1xakaS8edVzbMCX9sVkG_4Iqxz9FE5dP8"
+      },
+      {
+        "id": "sandakphu",
+        "region": "sikkim",
+        "name": "Sandakphu Phalut",
+        "state": "West Bengal",
+        "difficulty": "Moderate-Hard",
+        "difficultyStyle": "bg-secondary-fixed text-on-secondary-fixed-variant",
+        "months": "Oct – Dec",
+        "elevation": "11,930 ft",
+        "duration": "7 Days",
+        "bestSeason": "Autumn",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuA-68e5sR6MCvvZ9AfosFQ377xh3hQv8Q8x3MfJAcC7ubxf-Tpb0WS-lLxqB_RUKj6Q52Kao24upMR5kDzxRCwX3yyIrE8BXn8Ey72RPrKEhupqNZ_f-anFaSSL1O7_pZmq_TTBytDHgbsWonsGpuuQ2B4lfWkyx-RyuQYlsq0M5jvaS_DZ4jrvuVA-9NycpAlBpb4D6_O5BdMjVX22bULEnaPbF5FmqhfPn7cYG-E"
+      }
+    ]
+  },
+  "search": {
+    "recentSearches": [
+      { "title": "Kedarkantha Summit Trail", "subtitle": "Uttarakhand • Sankri Basecamp", "query": "Kedar" },
+      { "title": "Hampta Pass Crossover", "subtitle": "Himachal Pradesh • Manali to Spiti", "query": "Hampta" },
+      { "title": "Roopkund Mystery Lake", "subtitle": "Chamoli • High Altitude Glacial", "query": "Roopkund" },
+      { "title": "Kudremukh Peak", "subtitle": "Karnataka • Western Ghats", "query": "Kudremukh" }
+    ],
+    "trending": [
+      { "rank": 1, "name": "Kashmir Great Lakes", "query": "Kashmir" },
+      { "rank": 2, "name": "Sandakphu Ridge", "query": "Sandakphu" },
+      { "name": "Kudremukh Peak (Monsoon)", "icon": "grass", "query": "Kudremukh" },
+      { "name": "Har Ki Dun Valley", "icon": "landscape", "query": "Kedar" },
+      { "name": "Pin Parvati Pass", "icon": "north_east", "query": "Pin Parvati" },
+      { "name": "Markha Valley", "icon": "terrain", "query": "Markha" }
+    ],
+    "styles": [
+      {
+        "tag": "Himalayas",
+        "title": "Alpine Passes",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCE17Y6WaVVUAXlW2MO1ArIanpeLMBlCnS2EQYQO4XCIlIJ4Hn2JqjcgidAnhk8rDIMi6fSLHB1sgjgBVQTZrS1XFWDz_UnYCoQHcXW8rRhUNbcnoOOLQe340dHx2qXSSKH7wWDvjmItoixzbvAZsvKBf3__nu5PYkcgJA6VfHJ-AYtJlv0mtLUAxC4eUtaLof951h1P42RW6x_-9NsnmYX54b_67LX0R7vsM7tpC8"
+      },
+      {
+        "tag": "Glacial",
+        "title": "Sacred Lakes",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCgnOrkeObqKobSw-NVhpU0gbKEASGZ5qaH_O_AQphFiR09bYGJ5pEw58Y2BiBMhXgdwlaiaYym39ThcJY-I7I1X4PqePEMYT637yX7BTaQrV3AZWyeDu3VNoEuK9mEDSdrC0mnai21yrRo-XFX4d_Sh64TLGyI7Q6FNgft82Ag10o6epdCroP_sChZEXPgK5D4jzz3-AdVCMQyRKpN-_K3Mt4FvXCj6v1CSyKM1Lc"
+      },
+      {
+        "tag": "Western Ghats",
+        "title": "Monsoon Escapes",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5WpnEs4a6k6HGo9T5Ns3PoVJE4ez_uxgic_dYdSrri_LwHZTpE5G7WpyRAHrQswPo84zyhImvehrP7U4uf40y4zM7T9QT3WkPn6Sk_8IIGWr-D3lkyAt84C4mSNjZrLPUqsrqSTK0ERBV_d4VawSP05vaWpWUIbUgf6gEjW0htUNwqYhjuz9RUwlGv2-FNjo_Dw4zprbT8_9caRyGuUqnN6Fesq418pgE-DsnMNM"
+      },
+      {
+        "tag": "Easy / Mod",
+        "title": "Weekend Summits",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuChovQkeZPVriYrfvjpCn-uHrlzOrHBTHSQhV5J8qZLiexh6_vNtEKxDeDDOxtvfXT-8k7FTdfGXT14XoScz8yyNC4WeWVPvGKBRcjohEyyletTS7reGfsUos2kAXEEG8FywBcA5paPpmmGoHB8y_9yuzcD6iU82v90niFcC_VH9mxOIH8Ej0QQJV2YQttO4J68to9AXj4p8MaTUQ0jM7OdRFpwYMup0BlfTukFE_o"
+      }
+    ],
+    "matchingKedar": {
+      "topMatch": {
+        "title": "Kedarkantha Summit",
+        "region": "Garhwal Himalayas",
+        "altitude": "12,500 ft",
+        "difficulty": "Moderate",
+        "duration": "4-5 D",
+        "distance": "20 km",
+        "grade": "Grade II",
+        "permit": "Govind NP",
+        "season": "Prime Winter Snow: Dec - Apr",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAa6YCrmT6_VwMqI74cPB3yzKN8FAe1dPmqEO_hxKxgfl_XGzZmo6lOJjfQLimQ9smkzSHn2ozirTTuVFSvfxy3NGfdpIcshkCmQJA89Mtc3gzlSE8fI7jU7Bq8K1o08kLbnMGTYWfLNvYzKOQTTYV2vAHdjkBkKYxmJ3rAfwb_vr4W7fKxwrpcq3rcfyAqP5096tQRgTsQwpijfM7zCbP5MA8FfgWYcEIOyInW6KM"
+      },
+      "otherResults": [
+        {
+          "title": "Kedartal (Shiva's Lake)",
+          "altitude": "15,500 ft",
+          "difficulty": "Challenging",
+          "duration": "6 Days",
+          "meta": "Gangotri Glacier Zone • IMF Permit Required",
+          "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuA1KlZWRlT6hFjOj8JGD-BgN4uYGPSY0g6cfWZnTa74GYKlHzDhlU8DlHsAmmZr4kCj21NdKufISdg13JMjOlgbv_6--Mpim91j5wOE5DfcTwXmJcRa8wjkr2Ad4d90Rv3w5mrzT4nC9i568BHCFwZx9m9o75D1PvbcZbNrY_Y4K2zTmqmD7pvVU-HccfTROWbUcAhZS_HGBLyB1RGuDgqDMR-HZAs_pjqvRArChYg"
+        },
+        {
+          "title": "Har Ki Dun & Ruinsara Tal",
+          "altitude": "11,800 ft",
+          "difficulty": "Moderate",
+          "duration": "7 Days",
+          "meta": "Tons Valley • Ancient Alpine Culture • Autumn & Spring",
+          "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDg0yDbpg6Qm4nAgSTKzAOFXvzK4OZkSAPjZQ_flGVEkRyK58z1dwfG-BQIEXTtziQVGsEFwXTk77e-3uyDOFtiV7bixDhOJlxYGXA3QqUc_RpXVwhPNB1wi30ZlYw_m0qT-tdOFFUhXfBpC8NJSs8IzbAndYR12w_XGK0yWxWj3UrWB6Jn7kwpfi9C_xu7iK5E19dckToZVmf3LEUSO7zdgrfVRKVisNlapDwlFGg"
+        },
+        {
+          "title": "Madhyamaheshwar & Kedar Dome",
+          "altitude": "11,470 ft",
+          "difficulty": "Moderate",
+          "duration": "4 Days",
+          "meta": "Panch Kedar Corridor • Meadows of Ali Bugyal",
+          "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuBq_x7Klr4aPwJj5l9841VYxaATu0BSWkPfROgxduw3OjDM-msGaosCuMPEGTztRI0ClMGSKNrjPEhqF2vyqnSVQpi7bhA4V09tBjeyuuFz5YaLTAV-jgjxeaRGZb3GAsQfJw6GkVpZqp5xfzlUI4Bc-1DTJ_TLHovlis04if5kR1E-RQVqBF_NgDiAbAhBeLOlSiPY2jQrQdSpVL9sUF0700hc-fHFBg7lZwMs-T0"
+        }
+      ]
+    },
+    "popularAlternatives": [
+      {
+        "title": "Hampta Pass Crossover",
+        "subtitle": "Dramatic transition from Kullu Valley green to Spiti desert",
+        "location": "Himachal Pradesh",
+        "difficulty": "Moderate",
+        "status": "Open Now",
+        "duration": "5 Days",
+        "altitude": "14,100 ft max",
+        "distance": "26 km",
+        "rating": "4.8",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCyEqENDNeDpRgTB6lx1uNPusMc59_Qeplz5AwnNYHAp_KlwOLYy0fkovaUtNygUpXsoc5efTnMle297pMassy8WL7cEWwfQlIM8CDdLjwkLGURTDemfblycNOZunnXJTT7UqyFT_X-yu3N--Fr7u844LFLh2QsW4ausqp657_7FmnG3mbkIluKVq4NtbmWQUb88HJoqMiTFdlCQC6STIKMRHgpxrumdyNmgQ-eTw8"
+      },
+      {
+        "title": "Kashmir Great Lakes",
+        "subtitle": "Seven high-altitude turquoise tarns over consecutive passes",
+        "location": "Sonamarg, Kashmir",
+        "difficulty": "Challenging",
+        "status": "July – Sept",
+        "duration": "7 Days",
+        "altitude": "13,750 ft max",
+        "distance": "72 km",
+        "rating": "4.9",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD3xCd7v7vSSyVlb95A_Wbu9GBnG8FZXfKeot5SHSlylhdXrZkHYPHF242KismRjTEkVKM6yTpA5UlSyhiym7fAkuka-TX0i3O3LHYevHPBf7wD2h3ivAT8hVKLYpWxGwBoWTbi5OY6Am12GeiDH7gdcl0untID3nKnm6hutLn8ETx9TtnvMXJbjk4fIweRQCcgfFMd2kgJwwfewxB9q_XAKoEvsR2BhNSb2462NLk"
+      }
+    ]
+  },
+  "maps": {
+    "treks": {
+      "kedarkantha": {
+        "id": "kedarkantha",
+        "pinLabel": "Kedarkantha",
+        "pinPos": { "x": 270, "y": 120 },
+        "pinColor": "fill-primary-container",
+        "regionFilter": "himalayas",
+        "highAlt": false,
+        "title": "Kedarkantha Summit Trail",
+        "region": "Uttarakhand • Garhwal",
+        "difficulty": "Moderate",
+        "diffClass": "bg-primary-fixed text-on-primary-fixed-variant",
+        "distance": "20 km",
+        "elevation": "12,500 ft",
+        "gain": "+6,100 ft net",
+        "days": "4-5 Days",
+        "w1": "Sankri Base",
+        "w1Alt": "6,400 ft",
+        "w2": "Juda Ka Talab",
+        "w2Alt": "9,100 ft",
+        "w3": "Summit Crest",
+        "w3Alt": "12,500 ft",
+        "pathD": "M 270 120 C 274 116, 276 112, 280 108",
+        "wp1": { "x": 270, "y": 120 },
+        "wp2": { "x": 275, "y": 114 },
+        "wp3": { "x": 280, "y": 108 },
+        "sparkLineD": "M 0 38 Q 90 32 150 20 T 300 4",
+        "sparkAreaD": "M 0 46 L 0 38 Q 90 32 150 20 T 300 4 L 300 46 Z",
+        "peakGain": "Ridge Gain: +6,100 ft"
+      },
+      "hampta": {
+        "id": "hampta",
+        "pinLabel": "Hampta",
+        "pinPos": { "x": 245, "y": 104 },
+        "pinColor": "fill-secondary-container",
+        "regionFilter": "himalayas",
+        "highAlt": true,
+        "title": "Hampta Pass & Chandratal",
+        "region": "Himachal • Pir Panjal",
+        "difficulty": "Moderate",
+        "diffClass": "bg-secondary-fixed text-on-secondary-fixed-variant",
+        "distance": "26 km",
+        "elevation": "14,100 ft",
+        "gain": "+7,800 ft net",
+        "days": "5 Days",
+        "w1": "Jobra Base",
+        "w1Alt": "9,800 ft",
+        "w2": "Balu Ka Ghera",
+        "w2Alt": "11,900 ft",
+        "w3": "Hampta Crest",
+        "w3Alt": "14,100 ft",
+        "pathD": "M 245 104 C 248 100, 252 98, 256 94",
+        "wp1": { "x": 245, "y": 104 },
+        "wp2": { "x": 250, "y": 99 },
+        "wp3": { "x": 256, "y": 94 },
+        "sparkLineD": "M 0 40 Q 80 30 160 16 T 300 6",
+        "sparkAreaD": "M 0 46 L 0 40 Q 80 30 160 16 T 300 6 L 300 46 Z",
+        "peakGain": "Crossover Gain: +7,800 ft"
+      },
+      "chadar": {
+        "id": "chadar",
+        "pinLabel": "Chadar",
+        "pinPos": { "x": 215, "y": 62 },
+        "pinColor": "fill-secondary",
+        "regionFilter": "himalayas",
+        "highAlt": true,
+        "title": "Chadar Frozen River Trek",
+        "region": "Ladakh • Zanskar Gorge",
+        "difficulty": "Challenging",
+        "diffClass": "bg-error-container text-on-error-container",
+        "distance": "62 km",
+        "elevation": "11,150 ft",
+        "gain": "+850 ft net",
+        "days": "8-9 Days",
+        "w1": "Shingra Koma",
+        "w1Alt": "10,300 ft",
+        "w2": "Tibb Cave",
+        "w2Alt": "10,750 ft",
+        "w3": "Nerak Falls",
+        "w3Alt": "11,150 ft",
+        "pathD": "M 215 62 C 218 64, 222 66, 226 70",
+        "wp1": { "x": 215, "y": 62 },
+        "wp2": { "x": 220, "y": 65 },
+        "wp3": { "x": 226, "y": 70 },
+        "sparkLineD": "M 0 35 L 70 34 L 140 33 L 210 30 L 300 28",
+        "sparkAreaD": "M 0 46 L 0 35 L 70 34 L 140 33 L 210 30 L 300 28 L 300 46 Z",
+        "peakGain": "Ice Level: Sub-zero Canyon"
+      },
+      "roopkund": {
+        "id": "roopkund",
+        "pinLabel": "Roopkund",
+        "pinPos": { "x": 292, "y": 132 },
+        "pinColor": "fill-secondary-container",
+        "regionFilter": "himalayas",
+        "highAlt": false,
+        "title": "Roopkund & Brahmatal Ridge",
+        "region": "Uttarakhand • Chamoli",
+        "difficulty": "Moderate",
+        "diffClass": "bg-secondary-fixed text-on-secondary-fixed-variant",
+        "distance": "24 km",
+        "elevation": "12,250 ft",
+        "gain": "+5,400 ft net",
+        "days": "5-6 Days",
+        "w1": "Lohajung",
+        "w1Alt": "7,600 ft",
+        "w2": "Bekaltal Lake",
+        "w2Alt": "9,885 ft",
+        "w3": "Brahmatal Pass",
+        "w3Alt": "12,250 ft",
+        "pathD": "M 292 132 C 295 128, 298 126, 302 122",
+        "wp1": { "x": 292, "y": 132 },
+        "wp2": { "x": 296, "y": 128 },
+        "wp3": { "x": 302, "y": 122 },
+        "sparkLineD": "M 0 38 Q 110 34 190 22 T 300 8",
+        "sparkAreaD": "M 0 46 L 0 38 Q 110 34 190 22 T 300 8 L 300 46 Z",
+        "peakGain": "Ridge Elevation: 12,250 ft"
+      },
+      "markha": {
+        "id": "markha",
+        "pinLabel": "Markha",
+        "pinPos": { "x": 230, "y": 80 },
+        "pinColor": "fill-error",
+        "regionFilter": "himalayas",
+        "highAlt": true,
+        "title": "Markha Valley Circuit",
+        "region": "Ladakh • Hemis Park",
+        "difficulty": "Challenging",
+        "diffClass": "bg-error-container text-on-error-container",
+        "distance": "65 km",
+        "elevation": "17,060 ft",
+        "gain": "+7,200 ft net",
+        "days": "7 Days",
+        "w1": "Skiu Village",
+        "w1Alt": "11,150 ft",
+        "w2": "Markha Camp",
+        "w2Alt": "12,460 ft",
+        "w3": "Kongmaru La",
+        "w3Alt": "17,060 ft",
+        "pathD": "M 230 80 C 235 77, 240 76, 245 74",
+        "wp1": { "x": 230, "y": 80 },
+        "wp2": { "x": 237, "y": 77 },
+        "wp3": { "x": 245, "y": 74 },
+        "sparkLineD": "M 0 42 Q 100 36 180 28 L 300 4",
+        "sparkAreaD": "M 0 46 L 0 42 Q 100 36 180 28 L 300 4 L 300 46 Z",
+        "peakGain": "High Pass: +7,200 ft"
+      },
+      "sandakphu": {
+        "id": "sandakphu",
+        "pinLabel": "Sandakphu",
+        "pinPos": { "x": 378, "y": 192 },
+        "pinColor": "fill-primary-container",
+        "regionFilter": "east",
+        "highAlt": false,
+        "title": "Sandakphu Phalut Trail",
+        "region": "West Bengal • Singalila",
+        "difficulty": "Easy/Mod",
+        "diffClass": "bg-primary-fixed text-on-primary-fixed-variant",
+        "distance": "46 km",
+        "elevation": "11,930 ft",
+        "gain": "+5,100 ft net",
+        "days": "5 Days",
+        "w1": "Manebhanjan",
+        "w1Alt": "6,300 ft",
+        "w2": "Tumling Meadow",
+        "w2Alt": "9,600 ft",
+        "w3": "Sandakphu Ridge",
+        "w3Alt": "11,930 ft",
+        "pathD": "M 378 192 C 382 188, 385 185, 388 180",
+        "wp1": { "x": 378, "y": 192 },
+        "wp2": { "x": 383, "y": 186 },
+        "wp3": { "x": 388, "y": 180 },
+        "sparkLineD": "M 0 39 Q 120 30 200 20 T 300 10",
+        "sparkAreaD": "M 0 46 L 0 39 Q 120 30 200 20 T 300 10 L 300 46 Z",
+        "peakGain": "Singalila Ridge: 11,930 ft"
+      },
+      "goechala": {
+        "id": "goechala",
+        "pinLabel": "Goechala",
+        "pinPos": { "x": 395, "y": 175 },
+        "pinColor": "fill-error",
+        "regionFilter": "east",
+        "highAlt": true,
+        "title": "Goechala Pass Expedition",
+        "region": "Sikkim • Kanchenjunga",
+        "difficulty": "Challenging",
+        "diffClass": "bg-error-container text-on-error-container",
+        "distance": "90 km",
+        "elevation": "16,200 ft",
+        "gain": "+10,400 ft net",
+        "days": "9-10 Days",
+        "w1": "Yuksom Base",
+        "w1Alt": "5,800 ft",
+        "w2": "Dzongri Top",
+        "w2Alt": "13,024 ft",
+        "w3": "View Point 1",
+        "w3Alt": "16,200 ft",
+        "pathD": "M 395 175 C 398 171, 401 168, 404 163",
+        "wp1": { "x": 395, "y": 175 },
+        "wp2": { "x": 399, "y": 170 },
+        "wp3": { "x": 404, "y": 163 },
+        "sparkLineD": "M 0 44 Q 90 35 170 20 L 300 2",
+        "sparkAreaD": "M 0 46 L 0 44 Q 90 35 170 20 L 300 2 L 300 46 Z",
+        "peakGain": "Massif Ascent: +10,400 ft"
+      },
+      "rajmachi": {
+        "id": "rajmachi",
+        "pinLabel": "Rajmachi",
+        "pinPos": { "x": 162, "y": 332 },
+        "pinColor": "fill-primary-container",
+        "regionFilter": "western-ghats",
+        "highAlt": false,
+        "title": "Rajmachi Fort Trek",
+        "region": "Maharashtra • Sahyadris",
+        "difficulty": "Easy/Mod",
+        "diffClass": "bg-primary-fixed text-on-primary-fixed-variant",
+        "distance": "16 km",
+        "elevation": "2,710 ft",
+        "gain": "+1,450 ft net",
+        "days": "1-2 Days",
+        "w1": "Udhewadi Base",
+        "w1Alt": "1,260 ft",
+        "w2": "Manaranjan Fort",
+        "w2Alt": "2,200 ft",
+        "w3": "Shrivardhan Top",
+        "w3Alt": "2,710 ft",
+        "pathD": "M 162 332 C 164 330, 166 328, 168 325",
+        "wp1": { "x": 162, "y": 332 },
+        "wp2": { "x": 165, "y": 328 },
+        "wp3": { "x": 168, "y": 325 },
+        "sparkLineD": "M 0 40 Q 140 36 210 28 T 300 18",
+        "sparkAreaD": "M 0 46 L 0 40 Q 140 36 210 28 T 300 18 L 300 46 Z",
+        "peakGain": "Fort Bastion: +1,450 ft"
+      },
+      "kudremukh": {
+        "id": "kudremukh",
+        "pinLabel": "Kudremukh",
+        "pinPos": { "x": 188, "y": 442 },
+        "pinColor": "fill-secondary-container",
+        "regionFilter": "western-ghats",
+        "highAlt": false,
+        "title": "Kudremukh Peak Trek",
+        "region": "Karnataka • Western Ghats",
+        "difficulty": "Moderate",
+        "diffClass": "bg-secondary-fixed text-on-secondary-fixed-variant",
+        "distance": "22 km",
+        "elevation": "6,207 ft",
+        "gain": "+3,100 ft net",
+        "days": "1 Day (10 hrs)",
+        "w1": "Mullodi Camp",
+        "w1Alt": "3,100 ft",
+        "w2": "Ontimare Tree",
+        "w2Alt": "4,600 ft",
+        "w3": "Horse Face Peak",
+        "w3Alt": "6,207 ft",
+        "pathD": "M 188 442 C 190 438, 192 435, 194 430",
+        "wp1": { "x": 188, "y": 442 },
+        "wp2": { "x": 191, "y": 436 },
+        "wp3": { "x": 194, "y": 430 },
+        "sparkLineD": "M 0 42 Q 130 33 210 22 T 300 12",
+        "sparkAreaD": "M 0 46 L 0 42 Q 130 33 210 22 T 300 12 L 300 46 Z",
+        "peakGain": "Grassland Ridge: +3,100 ft"
+      }
+    },
+    "curatedList": [
+      {
+        "id": "hampta",
+        "tag": "Himachal",
+        "difficulty": "Moderate",
+        "title": "Hampta Pass & Chandratal",
+        "subtitle": "Crossover trek from Kullu to arid Spiti",
+        "altBadge": "14k ft",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDqapyY_8fespz-dNMaJu8nDv_dYv3eczMVYR-o9EFV384Mt-EuM5A6WJ83lgGpkby21xH0CoR2O5-J331eKSlnHCCoLI2w2CoSPlQ7_X5Owj5DFbyFhlDT1f05aOOvwL_SQNvDnpvreekiWCE6necm3ehDTpOurMWIdYDXYq6Uw8iWjltEK0rVzmsG6mZzflBVSCbyEWdV1bsqEgRsUxGS1a8LjzvN1JnN_DV1tX8"
+      },
+      {
+        "id": "kudremukh",
+        "tag": "Karnataka Ghats",
+        "difficulty": "Day Hike",
+        "title": "Kudremukh Peak Trail",
+        "subtitle": "Horse-face ridge with lush Shola forests",
+        "altBadge": "6.2k ft",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAUpaZLEPrrP8RmS2u7ejKG9t_8prM3qleAbrlf4nEAWSvvAlMU1YIDafIt7akjDSlih0bnIewYipSdjCig_KcaUE3hvJUiUwA-gk7yZzJSquJRtsRdGC98-iV9aD-BsMbojsmhbhTEqo6IsKCgFQJqPbLGGFair3oDXkdJXA2gc4rxLZeVdQJHLzufNxtxq7k2EXIFZgnhcDPDMnIX6L_timK359JT6zh8r5zqMNs"
+      },
+      {
+        "id": "chadar",
+        "tag": "Ladakh Zanskar",
+        "difficulty": "Challenging",
+        "title": "Chadar Frozen River Expedition",
+        "subtitle": "Sub-zero canyon traversal on Zanskar ice",
+        "altBadge": "11.1k ft",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDVS81nrfrfn_wc3epqIeajP_pJ0ft8a158OPoD9oHpF6_vKZ7M67U-eAR4KQL1QojWu9YEuSMax3jiUkuZNFcCLaGuW8s5C25LEIk6Ywl5_5I0TNUjeT1KiURY5hd6p4K__46GzIL9t-JwU-fBJF32d6zOOzT2gEE-XrjrTm_JG8kwGMV8lusk_pSl-h4gmSfaFZEUpS9vMXdwkaGjsT0XqGIHrLLzyN-CZA2l3KM"
+      }
+    ],
+    "telemetryMap": {
+      "bgImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuCI3ijfJ1K5643zaB3mrW2tfEQ3daeSOl576Jal3CFwcxCR8PoQcusWLav-3etTvYGiY8T5zC4uamKbVr2fiCfl_zPhOREbmGJk_NeEsdPlrn_DHsHxP-45KfQMQD08pPGopDyuQY4PHnfVYLADZmyFSmTiD15Ybbh5eUwoHx7E5B7M7MDESB1DrmYG3rcb2-6En-xb9dHSkvRM6gUesVEOb1AcBYeqESco0CVHoAU",
+      "sankriImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuD1xZGi_tzPnv_SvqvTdPKvnOztrm61K1tCI6ZkJEZsqu__725jOlG9ohZdT4WPghtuRRsLdg_pyDcMxA61Ltpl0XR6pgGrsWsDWxprOTYR6KEm7JGwO0r8vhHPhteHlm9ETXQ3IkrwIzp5NB333SUiBQhRwILPRx90M9-phijfW8xymzUHfNOSlNR9mJn1ucVzFP-QEiwbbK4tK75ZmnQJyRC0vnbUD46-lSrJ19c"
+    },
+    "downloadLayers": {
+      "regionTitle": "Kedarkantha & Har Ki Dun",
+      "corridor": "Garhwal Himalayas Corridor",
+      "thumbUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCgUq2d5IzvwNy5BloJwS1aKNac42yDXfs0b6VbG3Ack-r_yB_6nnoDcV-t0C1t-jAqJB2lRS4vDGKM5_zZhUDFV16xJaCl0Oac5oqPLGSrW4ODDV5LG5i6f0rxM2elfZvyhhLWjCipqNBH8hTu5ddhC86il8dYMXAyFwNq3IVCeS6j0yniuQDwCWFiJeRoPMapl0ykCcxP1SLKSBaf1765CloQVfTVPRC2uo-HA2c",
+      "layers": [
+        {
+          "id": "topo",
+          "name": "Vector Topo & Contours",
+          "sizeMb": 185,
+          "required": true,
+          "defaultChecked": true,
+          "description": "20m interval elevation contours, Survey of India geo-grid, key campsites, spring water points, and mountain pass junctions.",
+          "tags": ["Vector 1:25,000", "Water sources"]
+        },
+        {
+          "id": "sat",
+          "name": "High-Res Satellite Imagery",
+          "sizeMb": 430,
+          "required": false,
+          "defaultChecked": true,
+          "description": "True-color snowline coverage, exposed granite moraines, Har Ki Dun valley forest canopy, and sub-1:10,000 ridge zoom tiles.",
+          "tags": ["Sentinel-2 10m", "Winter snowline"]
+        },
+        {
+          "id": "dem",
+          "name": "Digital Elevation & Slopes",
+          "sizeMb": 120,
+          "required": false,
+          "defaultChecked": true,
+          "description": "Dynamic 3D hillshading, slope angle gradient shading (>30° avalanche risk zones), and live GPS profile rendering.",
+          "tags": ["Avalanche slope alert", "3D Relief"]
+        }
+      ]
+    }
+  },
+  "saved": {
+    "collections": [
+      {
+        "title": "Monsoon 2025",
+        "subtitle": "Ghats & Ridge Crossings",
+        "count": "3 Treks",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCiPSNC6iBGng0OWru7pKB5pmFcl4Whf_Md31xVa7UlHbG-4_HugvnUc3YnUulzl2-yByUOyWAGWTzT1dCdZ0j5oz_xU0Y098V7DOq4xZYMcKxUo5R_HPw1abI1Vrlb-bBB30mhrAT69jXdfhPCpOAzv78jlPT6FWGMZs-Grwd5hTF4tndE2da1KUSZcNnMygKLHAYvvbL0jBX_Hrr9dUaxjc9ChnInm39Y-61hZd4"
+      },
+      {
+        "title": "Winter Summits",
+        "subtitle": "Kedarkantha & Kuari",
+        "count": "2 Treks",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDSTroDDDqOzDM0HiT_vMtK2J_R1YSCftHdXOm-uq5q3maJgw6I6MJ0Mv5dmSQCQy5QiuE51FRHDzPgG9tChsZFfBfdRf465UuMjVAmVCX_fvbK989yZdx099-R-Zu2BJbAg2_ao8lvWQUNQ7-5_zoQUf0VRMBlAD7EpxYYG1o8TasYrNfxuiN-I7TSUqoxhZIeY8hDE_mu1oDg4m0l9tABcKZ_0jNJwBG19LGYoXg"
+      },
+      {
+        "title": "Weekend Escapes",
+        "subtitle": "South India High Points",
+        "count": "3 Treks",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDmK_G7-Pl2Ed5ZtQhxHwNflgdZv9lv_MW_VjxDopEh5dA--StWc0d83InJfyAPY45zWk2LXayb0ZizwHRqkimWNj8dGiDm3iNGt2nmA1iuwsBR2IbmlElLBMlMc2WSTArdszELCV1_jK5nr77ygaGRjSxBYe8fG8vVU4ci__I3e-3Xgkj8Rtq-J9JlvTlaSANPvoS4YDJBfJXTsgNskmHgdCtE1FPP-oWSKn6qofc"
+      }
+    ],
+    "vaultRoutes": [
+      {
+        "id": "kedarkantha",
+        "name": "Kedarkantha Summit",
+        "location": "Garhwal, Uttarakhand",
+        "altitude": "12,500 ft",
+        "duration": "4-5 Days",
+        "difficulty": "Moderate",
+        "cacheBadge": "Offline Cached (185 MB)",
+        "cacheState": "ready",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuB2BycwAr2IhSy8kjzgyxeAergRMlFppJ63DRas5srdLGng3TlkcDSByiFsJMTAjgRRJmxcyjyDpTsLRDr5fCzjfOfOn13VtKmprz7Pz0IHSqTDXEzc6SbuRW0OfgywXYjLdqStq7eEkm2yFEuGOL-d9HfoZjK7UsP5smAP4DSR6VVCTtlpsN-7OeqdT1BtDxuN_jNVOwYb4Wls54Ft0HT-cERgYm2iaBLD5ygrKe8"
+      },
+      {
+        "id": "hampta",
+        "name": "Hampta Pass Crossover",
+        "location": "Pir Panjal, Himachal Pradesh",
+        "altitude": "14,100 ft",
+        "duration": "5 Days",
+        "difficulty": "Challenging",
+        "cacheBadge": "Partial Cache (65 MB)",
+        "cacheState": "partial",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCt7mNZ6fGhStWpDUvPTiJtr0sKpDQNQc64RmPwuVJdVEM9UuaIt8fG5-kEWBFCmF2xrtpomSp53PTDaoaFUF2DNmuWkeyo3hN0Mt4W4P0XS3F3MEGX3HowkTTRIxLs4rkmPzeE3CHXuTiLbuxhNxf6Sa60m8-r20_QdLhx2TNHZwZx4fkOLb4XosaFoJoVQwTvdt3tj9JQt6ZXyh11KOASZk3vKbS1mV5s7fJjw9k"
+      },
+      {
+        "id": "kudremukh",
+        "name": "Kudremukh Peak",
+        "location": "Chikkamagaluru, Karnataka",
+        "altitude": "6,214 ft",
+        "duration": "1 Day Hike",
+        "difficulty": "Moderate",
+        "cacheBadge": "Offline Ready",
+        "cacheState": "ready",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDRRwgEb6h30GRxVMbV2u9q1tdhRJ-ex-7_wWWlQX3yXVu24QdDuNcnfwpx_muphkO_u0WhWNWLDPD1Er2oRK8vzGWNqWorkUHzCsFiBivEHgqA_mBTN8EQr-8z6dlccH2BVrRF4N5CM_eFCWPdQHqYIFFjXazcBanAIIbrBj7icp9WjMFcx3oorRYQlzTyjJzy6HlkIXjAdqIvAdGImcbkn8shxjJ6p7ia3rrnIAQ"
+      },
+      {
+        "id": "vof",
+        "name": "Valley of Flowers & Hemkund",
+        "location": "Chamoli, Uttarakhand",
+        "altitude": "14,200 ft",
+        "duration": "6 Days",
+        "difficulty": "Easy-Mod",
+        "cacheBadge": "Cloud Saved Only",
+        "cacheState": "cloud",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDbUvX1mrHv3VUzqPikCNMUQOzbeDnRMbfKW7S5cDaLmpaq5yWLNLxgzX2iUF7bQ__mgdcEyF4YfP6nYZa0McNg_VEKwoPZ1sAOt82QBOx69fTZGW5NfVAZm9VnfbYPFqjp21CSbe-v-6H4m-jj7Il6Oc8ZHKhZgNkEW3pz-z8P3qzNv8P30w4oKvLdovWzjn0Fc2ke2Folcv7SPBVPQRywOij5CcyRom1RUcrRVuY"
+      }
+    ],
+    "waypoints": [
+      {
+        "name": "Juda Ka Talab Spring",
+        "altitude": "9,100 ft",
+        "note": "Kedarkantha Trail • Reliable stream 50m east of campsite",
+        "icon": "water_drop",
+        "badgeStyle": "bg-primary-fixed text-primary"
+      },
+      {
+        "name": "Balu Ka Ghera Pitch",
+        "altitude": "11,900 ft",
+        "note": "Hampta Pass • High gust wind hazard; anchor guy-lines firmly",
+        "icon": "air",
+        "badgeStyle": "bg-secondary-fixed text-secondary"
+      }
+    ],
+    "offlineMapsList": [
+      {
+        "id": "kudremukh-map",
+        "title": "Kudremukh Peak & Shola Ridge",
+        "location": "Chikkamagaluru, Karnataka • 1,894m",
+        "sizeMb": 142,
+        "status": "downloaded",
+        "region": "Western Ghats",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuCNXCO3e8BjopVr5dF597iF9Su2UuC4uiYsejoI6bRy0FKgzVaks_XCGdge8qob8rqwHQ9Ewnh4UbWlG4D-FVRDbCHeg3aKo5kOBkmwyUQhKg3SD-r3lTfSMWb7X7NhTsRsvBUWrSGAswAbYZsAJ84hocL85OKNq8KAGtX2cwUiVUjg30WD3hIe5NxtgS0Um40sebSrFF3q8KlOm1Z7APZCs5kTSixzRU6lSv2DQpQ"
+      },
+      {
+        "id": "vof-map",
+        "title": "Valley of Flowers & Hemkund Sahib",
+        "location": "Chamoli, Uttarakhand • 4,329m",
+        "sizeMb": 260,
+        "updateMb": 45,
+        "status": "update",
+        "region": "Himalayas",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuB78z62_RoOPPnDWXGp1T_yIKTrDDRV4J7KNE6XL6R4EuVYkkQvEeOgQZCwTHkGsqq2gNQCy8YWoWFV2h52cUuY6Bod3gc3S2piQH6rPW3xYrlGuoNoQI9szgZk1CSC6Qj6yhZLAFQoD17u-Y33xJat4lBAq_Stssso9km9ox9E-ReR_VBtGo_462syKJe5zHSAFQXLw503JUekieGk-iLFvLSGnxnU4r2E12XXIiQ"
+      },
+      {
+        "id": "roopkund-map",
+        "title": "Roopkund Mystery Lake Trail",
+        "location": "Garhwal Himalayas • 5,029m",
+        "sizeMb": 380,
+        "status": "delete-target",
+        "region": "Himalayas",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDGUgojOaRKRcRecWQ0mE36hbBlItutp2JPBQsRGhrqQR3RRpy-xoj8qrsT0UfErjlFsQWfrFs493xAYYs9gQ5JRedz0pS65767HIsRXehijTveTvxmWpPNcAL2EE1TkD4sJEXgIcIKS6qE9urioe41h7GAS5BoJF-5CdrdBhmPaHLvdhSMa9CP7BUCD6PuXf7UCA9XWBpC63ROF95V0f1JEhhjazPv_Oemfqea-iQ"
+      },
+      {
+        "id": "hkd-map",
+        "title": "Har Ki Dun Cradle of Shiva Valley",
+        "location": "Govind Wildlife Sanctuary • 3,566m",
+        "sizeMb": 185,
+        "status": "downloaded",
+        "region": "Himalayas",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuD00tvjNlP0RHiq-zYJkL_jL6CykehyA1FQT89XNtf6C-sDhuGsWDHjX774hG94IhQwAEVgzqJQyVcXb9FjYiv2bAiw5fZVYAamUXBhch7jXWKyWyDqeXiRLd3JX2bhlL0EJFUaZgDjurDcaIL9ynfANJlFe5UHRFcSVJC8mepiIi6-rT14bTZtEQ5WPqUMevr9vKA9A1KuY7GdxluFvfyUkaDkaKrb3j8cLhA92UA"
+      }
+    ]
+  },
+  "guides": {
+    "heroImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuB6isY4Aw0s6dxxKV2y8nYIwjnC8A9heDOmx6U6ALbsbZMyvN4Ku10l8yanbOKp4k0I_2QnbfwfUDvF4GjNZimJFPhk7QQ95DUJP4n0BJ44HQ2Gl4lp9Kg51vm7j9V_PTobvxjXcnKItu7aGUgTlY73vfeUXDyVzA7c22cvhj6Mx0USGN_-OncuEG3Krt2oKJQtEtoP2w3O-CJ3Myl06cg_99Sghdfk6Avbw0Hc-d4",
+    "articleDetailHeroImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuD1BbVuG03vFFknvU7rpaPNkK8FHtp_WeuC-RIaR5uG8VyOBZC4B22sb8I8k5WEO2jksb5AHIbBrJwOueibqKKjqWc64EFGcQyFvrp4KqPOonzPXLaCeyb-kvCYt0pXuGoNzsYXV9bmk-NI-zCIY2Ux7b0dIrRqAmgxW7UIrZ-1owzgKjTXVlx3pNexDyz9FVYnamYRkI4NmcuI-Tf5OTcxgDjXZ6SKTXp85H-WTzs",
+    "essentials": [
+      {
+        "badge": "8-Wk Program",
+        "title": "Himalayan Fitness Plan",
+        "description": "Cardio base & quad endurance conditioning targeted for passes above 12,000 ft.",
+        "footerIcon": "fitness_center",
+        "footerText": "Daily Routine Included",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDK4kASx0gFoFz3ofnlKwioU7ve6VfBCClDHXbGLAfDKS6PgqVJ8Xf-kkzUwjBlB6LCQUE7fmdCstOXi6ZhPrwjxk46pnIzj25Qi3QaLmeSNQJi8Tk2ws6aZfY34xGE49yyqYNyhHcWnvWb5tq21mu8cQa34-Mptm4LDOk2koyQGh3BnhQ4rtVLXo_x-pNil0_t49HQukZ1NxR4nhrjNVnwQZkCBUQtEG2pKyIxJPQ"
+      },
+      {
+        "badge": "Under 10kg",
+        "title": "Packing Checklist",
+        "description": "The strict 3-layer thermal blueprint and zero-waste kit essentials.",
+        "footerIcon": "checklist",
+        "footerText": "Interactive Checklist",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuANCcsoeQVeA_ArPfCQKaS-a2kAjX5BFOBzZGFIBF4puGzgimRMy-BuOWkuf_IlbiAf4tMgckDyqe6SYsvDySlE4Zwn5b3_PtDW5N7iKBxznNeUDBAn9mO09Lqd3NfyOqWvtdks_MRPGHipssZZXjuIBHYjlOV11kVHceP2z2ePcOYFErJIk_hVoJ-4G-QyJmrN9nI_7Hn4uVyYndkAj9NWMJChbVkWCj3cww8dEvA"
+      },
+      {
+        "badge": "Monsoon Special",
+        "title": "Monsoon Trekking",
+        "description": "Leech barriers, dry bag compression techniques, and swift current crossing.",
+        "footerIcon": "rainy",
+        "footerText": "Gear & Route Guide",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDEGnMwC9-gfbap7RgSTDqshhwyk5dUrjJlc7EPQj5yDodg4WOjQ-25LoHU_X7T_sD6vC8q_s1_xlielYvOyJh0auUWoUXdYql0XBdnkox3cgsO8bC34cNaGSI8uQ0BQ5EWVU--fkybY2b4gIeZp89tDcMu3JIxTHvhAyibziYRZP_OFWQwaWwCG4w5rSA51GJj4xLyzEOwqJy4RsRKa--1yoIuEZBf3QKi43XoESw"
+      },
+      {
+        "badge": "Sub-Zero",
+        "title": "Snow & Microspikes",
+        "description": "Kedar Kantha to Kuari Pass: handling hard ice, verglas, and toe-box frostbite.",
+        "footerIcon": "ac_unit",
+        "footerText": "Winter Safety",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuAyHSXZZYaTFYH1xJEZzsFVaupiYIfmhuo-oAz_zsHj2lsLl1XIrmWL2eBpYqtx50hwaPMTTJq5YnXE6CeSdbhFlHNcfYxL35HxK5SZERMBcZWCiMR5ddhecdnyXc7rIFzL7vWsAdwwz4Su9VauUwUEQr4ctzMVB39oEQ0qX0nCRjKZ6GEkzMwYeWCUrbFV0trIWUDXprm59mzeB-5sbdcdqlm_XvTf5Z7InLI8hE4"
+      }
+    ],
+    "fieldManuals": [
+      {
+        "tag": "Safety",
+        "tagClass": "bg-secondary-fixed text-on-secondary-fixed",
+        "duration": "9 min",
+        "title": "Glacial River Crossing & Snow Bridge Technique",
+        "summary": "Timing water surges before midday solar melting, three-point baton anchoring, unbuckling hip belts, and assessing fragile snow bridges over hidden crevasses.",
+        "orgIcon": "school",
+        "org": "HMI Mountaineering Institute",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuBeIVPz-z4fW5_y2JXgW6oFbNs7om898x8TKSdX3KGIgsazbAi0lgvB9nMTzkpvenULbGr-O_iiymKsub4a4AVkr1eSc_rwnl9_gdtWt6eKSyVD0G8iDllMb4aknS4GZTQM4p98ZBaCMyfdI3CohaXuJZ1Lddtzhyin28APJ1LspMs5S1pnN1SisnZbaikeIHe3IVyOZ2X_OJ9XxVf9G7LvaUkT3lJj4Oz3EXtupck"
+      },
+      {
+        "tag": "Permits & Law",
+        "tagClass": "bg-surface-container-high text-on-surface",
+        "duration": "6 min",
+        "title": "Himalayan Forest Permits & Inner Line Clearances",
+        "summary": "Step-by-step portal clearance for Gangotri National Park, Sikkim RAP/PAP border passes, and Uttarakhand Forest Department eco-fees.",
+        "orgIcon": "verified",
+        "org": "State Forest Authority • Oct 2024",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuDNCp0V61Io5Xi9agFX2VuWN6W6S4_0k9590I9PxY_rPa8_4gZc9lUNiERC_TkSmaakIBx1eryRp_ofWHAZ5E3L3Ys24Cp7K3ruTpS9GbkRMAW2OEj265zZeu0zxLMpAfHHtnOPYtHBAZTjxqx3zDxqJKT8LtH0bXlXwgJH60eBX---OO1uOHxBYnItefu5utWqOjNOA873s76WB8UtUl7yyMJINc0ZwHag29ax1rI"
+      },
+      {
+        "tag": "Preparation",
+        "tagClass": "bg-primary-fixed text-on-primary-fixed",
+        "duration": "5 min",
+        "title": "Alpine Water: Glacial Silt vs Micro-organisms",
+        "summary": "Why standard UV purifiers fail against pulverized rock flour and how gravity settling combined with hollow-fiber membranes prevents giardia.",
+        "orgIcon": "health_and_safety",
+        "org": "Indian Wilderness Medicine Club",
+        "imageUrl": "https://lh3.googleusercontent.com/aida-public/AB6AXuBNQH8v4VtYtHXa1fozOr3atqcbSY7fVUjiU-cVUAfl2OK81gPKh7kAo1BE-5BcNi2Wnz2p5Jba-Ecc2SJ-JfQQIYh9dh7SWBEHwZD6A8Ge4UPoI_o3OZsIGycwRJ6_FvWzRhZPjsklZ8zKmAdb2NocJtmXqoVsNPajisLtEjVPV_jyKLoMPSvEwU9GXPF-6fgvtq-OEu7l7Zs5WffqhKsgKA7hDYqB0h3-xZCqIdg"
+      }
+    ]
+  },
+  "kedarkantha": {
+    "name": "Kedarkantha Summit",
+    "region": "Garhwal Himalayas • 12,500 ft",
+    "park": "Govind Pashu Vihar National Park, Uttarakhand",
+    "heroImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuBgagcQ1u3P79vlos_TssG0plYflDbh3hWxxmGBZB7bZI0GtCU2w5XkpMJaYpUi1_81pmoLeWPJlicwDEsU1dA32t0shMg8P0fYNjJE3zQXyxie8QYvOxlqtJLQ3Ou0zXOffuOybU4bgbYmPSWQCC3iDzGGd1bm5nRrM25NYreivq-4mj_fSur_9I7Fm3B-WTIQ08a0Dz4tKOF9JK8Xd0vF9GVcRRwbWukZrKDlPnU",
+    "itineraryHeroImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuBlX4dhob9Efee9_vs2OtfGl6PHPDf2duqVxl-MPSCfcTfqESpKrzfzXNVQzgWzZmh0N5o4fF2paXipWplcp3bEGLCDDf3Gbh5UZS98ZsmOj342bCaM8D3iGOkM-6pedYz7O7mJ5oDHV3T-JYwHD_H-UJ0mJO8EbmdEgE2XE4Ezg2NoCMUAPgM9HuLUbQG0i2vfLbulgYE_rljNgOMhJflGGuKY-sFDwiYMOfd8ojE",
+    "permitsHeroImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuDN0DfLA2iR5sng-VX2zOzw6hx1rewP9WSHF37S8oRWofhLV5wi0DwZXwD_XwYfWvBkwMImqJ3Es9hKizWeYsxdy8-J06LoNUawScAe2bKtFrKDiZ8UbgZD94l5JkmXt5yVeEkwq8gF-aTrJkTpT-gVJBsZOdiOxe_Gj0E8x73QodE_dFP73zPw-fzY91smdwpkUJQtA7UgDd2M0tJwNQ_yUvbuLGN90HA-qZA_3PQ",
+    "metrics": {
+      "distance": "20 km",
+      "maxAltitude": "12,500 ft",
+      "duration": "4–5 Days",
+      "difficulty": "Moderate"
+    },
+    "climateByMonth": {
+      "jan": {
+        "temp": "-15°C to -2°C",
+        "snow": "Sankri Village (6,400 ft)",
+        "gear": "Microspikes, Gaiters & Down -20°C"
+      },
+      "apr": {
+        "temp": "2°C to 16°C",
+        "snow": "High Crest Only (11,000 ft)",
+        "gear": "Trekking Poles, 3-Season Boots, Buransh foraging"
+      },
+      "jul": {
+        "temp": "8°C to 20°C",
+        "snow": "Absent (Glacial Ice Only)",
+        "gear": "Gore-Tex Hardshell, Poncho, Leach guards"
+      },
+      "oct": {
+        "temp": "-3°C to 12°C",
+        "snow": "First Frost on Apex",
+        "gear": "Windcheater, Fleece Midlayer, Clear Optics"
+      }
+    }
+  },
+  "onboarding": {
+    "experienceLevels": [
+      {
+        "id": "beginner",
+        "title": "Beginner & Weekend Hiker",
+        "icon": "hiking",
+        "description": "Comfortable with 4–8 km day trails, gentle elevation (<8,000 ft). Examples: Triund, Rajmachi, Kudremukh day trek.",
+        "subIcon": "pace",
+        "subText": "Target pace: Leisurely, marked paths",
+        "metrics": { "alt": "1,500 ft", "weight": "4-6 kg", "rest": "Every 30m", "badge": "Acclimatization: Gentle & Relaxed" }
+      },
+      {
+        "id": "moderate",
+        "title": "Moderate Trekker",
+        "badge": "Most Popular",
+        "icon": "forest",
+        "description": "Completed 2–4 multi-day treks. Can hike 10–15 km/day with a 10 kg backpack up to 13,000 ft. Examples: Kedarkantha, Hampta Pass, Valley of Flowers.",
+        "subIcon": "altitude",
+        "subText": "Ascent capability: Up to 1,000 m/day",
+        "metrics": { "alt": "3,200 ft", "weight": "10-12 kg", "rest": "Every 45m", "badge": "Acclimatization: Standard Himalayan" }
+      },
+      {
+        "id": "advanced",
+        "title": "Advanced High-Altitude",
+        "icon": "ac_unit",
+        "description": "Comfortable with technical terrain, crampons, scree, sub-zero camps, and 15,000+ ft passes. Examples: Pin Parvati, Chadar, Goechala.",
+        "subIcon": "explore",
+        "subText": "Expedition-grade & technical gear",
+        "metrics": { "alt": "4,800+ ft", "weight": "16-20 kg", "rest": "On Demand", "badge": "Acclimatization: Alpine Dynamic" }
+      }
+    ],
+    "regions": [
+      {
+        "id": "uttarakhand",
+        "name": "Uttarakhand",
+        "sub": "Garhwal & Kumaon",
+        "trails": "Valley of Flowers, Kedarkantha, Har Ki Dun, Roopkund",
+        "tag": "Best in Spring & Autumn",
+        "tagIcon": "eco",
+        "alt": "6,000 - 15,500 ft",
+        "defaultSelected": true
+      },
+      {
+        "id": "himachal",
+        "name": "Himachal Pradesh",
+        "sub": "Kullu & Spiti",
+        "trails": "Hampta Pass, Pin Parvati, Beas Kund, Bhrigu Lake",
+        "tag": "Lush meadows to cold desert passes",
+        "tagIcon": "filter_hdr",
+        "defaultSelected": true
+      },
+      {
+        "id": "ladakh",
+        "name": "Ladakh & Zanskar",
+        "sub": "Trans-Himalayas",
+        "trails": "Markha Valley, Chadar Frozen River, Stok Kangri",
+        "tag": "High-altitude arid peaks",
+        "tagIcon": "wb_sunny",
+        "alt": "11,000 - 18,000 ft",
+        "defaultSelected": false
+      },
+      {
+        "id": "western-ghats",
+        "name": "Western Ghats",
+        "sub": "MH & KA",
+        "trails": "Kudremukh, Rajmachi, Harishchandragad, Kumara Parvatha",
+        "tag": "Monsoon waterfalls & dense Shola forests",
+        "tagIcon": "rainy",
+        "defaultSelected": true
+      },
+      {
+        "id": "sikkim",
+        "name": "Sikkim & Eastern Himalayas",
+        "sub": "East",
+        "trails": "Goechala, Sandakphu-Phalut, Kanchenjunga base",
+        "tag": "Rhododendron forests & giant 8,000m views",
+        "tagIcon": "yard",
+        "defaultSelected": false
+      },
+      {
+        "id": "kashmir",
+        "name": "Kashmir Valleys",
+        "sub": "J&K",
+        "trails": "Kashmir Great Lakes, Tarsar Marsar, Kolahoi Glacier",
+        "tag": "Turquoise alpine tarns & nomadic meadows",
+        "tagIcon": "water",
+        "defaultSelected": false
+      }
+    ]
+  }
+}
